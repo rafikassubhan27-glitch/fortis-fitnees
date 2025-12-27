@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortis Fitness Kepanjen | Premium Gym & Fitness Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)); }
+    </style>
+</head>
+<body class="bg-zinc-50 text-zinc-900 font-sans">
+
+    <nav class="fixed w-full bg-black/90 backdrop-blur-sm text-white z-50 py-4 shadow-xl">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="bg-red-600 p-1 px-3 rounded italic font-black text-xl italic tracking-tighter">F</div>
+                <span class="text-xl font-bold tracking-widest">FORTIS FITNESS</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium uppercase text-sm tracking-widest">
+                <a href="#home" class="hover:text-red-500 transition">Beranda</a>
+                <a href="#layanan" class="hover:text-red-500 transition">Layanan</a>
+                <a href="#galeri" class="hover:text-red-500 transition">Galeri</a>
+                <a href="#kontak" class="hover:text-red-500 transition">Kontak</a>
+            </div>
+            <a href="https://wa.me/6282333327332" class="bg-red-600 hover:bg-red-700 text-white px-5 py-2 rounded-full text-sm font-bold transition shadow-lg shadow-red-600/20">
+                JOIN NOW
+            </a>
+        </div>
+    </nav>
+
+    <section id="home" class="relative h-screen flex items-center justify-center text-center text-white pt-16">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=2070" class="w-full h-full object-cover" alt="Background Gym">
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+        <div class="relative z-10 px-6 max-w-4xl">
+            <h2 class="text-red-600 font-black tracking-widest mb-4 uppercase">The Ultimate Fitness Experience</h2>
+            <h1 class="text-5xl md:text-7xl font-black mb-6 leading-tight uppercase">FORTIS FITNESS KEPANJEN</h1>
+            <p class="text-lg md:text-xl text-zinc-300 mb-10 max-w-2xl mx-auto">Pusat kebugaran mewah, bersih, dan alat terlengkap di Kepanjen. Mulai transformasi tubuh Anda sekarang!</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#layanan" class="bg-white text-black font-bold py-4 px-10 rounded-lg hover:bg-zinc-200 transition">LIHAT LAYANAN</a>
+                <a href="https://wa.me/6282333327332" class="border-2 border-white text-white font-bold py-4 px-10 rounded-lg hover:bg-white hover:text-black transition uppercase">Hubungi Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="layanan" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-black mb-4 uppercase">Layanan Kami</h2>
+                <div class="w-20 h-1.5 bg-red-600 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div class="p-6 bg-zinc-50 rounded-2xl border border-zinc-200 hover:border-red-500 transition group shadow-sm">
+                    <div class="w-12 h-12 bg-red-100 text-red-600 rounded-lg flex items-center justify-center mb-4 group-hover:bg-red-600 group-hover:text-white transition">
+                        <i class="fas fa-heartbeat text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2">Aerobik & Zumba</h4>
+                    <p class="text-zinc-500 text-sm italic">Kelas grup penuh energi.</p>
+                </div>
+                <div class="p-6 bg-zinc-50 rounded-2xl border border-zinc-200 hover:border-red-500 transition group shadow-sm">
+                    <div class="w-12 h-12 bg-red-100 text-red-600 rounded-lg flex items-center justify-center mb-4 group-hover:bg-red-600 group-hover:text-white transition">
+                        <i class="fas fa-dumbbell text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2">Gym & Kickboxing</h4>
+                    <p class="text-zinc-500 text-sm italic">Peralatan beban lengkap.</p>
+                </div>
+                <div class="p-6 bg-zinc-50 rounded-2xl border border-zinc-200 hover:border-red-500 transition group shadow-sm">
+                    <div class="w-12 h-12 bg-red-100 text-red-600 rounded-lg flex items-center justify-center mb-4 group-hover:bg-red-600 group-hover:text-white transition">
+                        <i class="fas fa-user-check text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2">Personal Trainer</h4>
+                    <p class="text-zinc-500 text-sm italic">Pelatihan pribadi & les privat.</p>
+                </div>
+                <div class="p-6 bg-zinc-50 rounded-2xl border border-zinc-200 hover:border-red-500 transition group shadow-sm">
+                    <div class="w-12 h-12 bg-red-100 text-red-600 rounded-lg flex items-center justify-center mb-4 group-hover:bg-red-600 group-hover:text-white transition">
+                        <i class="fas fa-apple-alt text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2">Nutrisi & Suplemen</h4>
+                    <p class="text-zinc-500 text-sm italic">Konsultasi gizi & suplemen.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeri" class="py-24 bg-zinc-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-black text-center mb-12 uppercase italic">Inside Fortis Fitness</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="aspect-video bg-zinc-300 rounded-xl overflow-hidden shadow-lg relative group">
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+                        <span class="text-white font-bold border border-white px-4 py-2">Area Latihan Beban</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?q=80&w=2069" class="w-full h-full object-cover" alt="Gym Area">
+                </div>
+                <div class="aspect-video bg-zinc-300 rounded-xl overflow-hidden shadow-lg relative group">
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+                        <span class="text-white font-bold border border-white px-4 py-2">Resepsionis Mewah</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=1975" class="w-full h-full object-cover" alt="Reception Area">
+                </div>
+                <div class="aspect-video bg-zinc-300 rounded-xl overflow-hidden shadow-lg relative group lg:col-span-1">
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+                        <span class="text-white font-bold border border-white px-4 py-2">Fasilitas Lengkap</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070" class="w-full h-full object-cover" alt="Gym Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-4xl text-center">
+            <div class="mb-8">
+                <i class="fas fa-quote-left text-5xl text-red-600 opacity-30"></i>
+            </div>
+            <p class="text-2xl md:text-3xl italic font-serif text-zinc-700 leading-relaxed mb-8">
+                "Tempatnya terlihat mewah dan bersih, lokasinya juga strategis dan dekat dari rumah. Suasana gym cukup nyaman untuk latihan singkat, alat-alatnya lengkap."
+            </p>
+            <div class="flex items-center justify-center gap-4">
+                <div class="text-left">
+                    <h5 class="font-black text-lg">Elfateeh Group</h5>
+                    <p class="text-zinc-500 text-sm tracking-widest uppercase italic">Local Guide - Google Review</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="py-24 bg-black text-white">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16">
+            <div>
+                <h2 class="text-4xl font-black mb-8 uppercase tracking-tighter">Lokasi & Jam Operasional</h2>
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <i class="fas fa-map-marker-alt text-red-600 text-xl mt-1"></i>
+                        <p class="text-zinc-400 leading-relaxed">Jl. Trunojoyo No.50, Krajan, Kedungpedaringan, Kec. Kepanjen, Kabupaten Malang, Jawa Timur 65163</p>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <i class="fas fa-clock text-red-600 text-xl mt-1"></i>
+                        <div>
+                            <p class="text-zinc-100 font-bold italic underline">Status: Buka - Tutup Pukul 18.00 (Hari Sabtu)</p>
+                            <p class="text-zinc-400 text-sm">Cek jam ramai harian di lokasi.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <i class="fas fa-phone-alt text-red-600 text-xl mt-1"></i>
+                        <p class="text-zinc-100 font-bold">0823-3332-7332</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-zinc-900 p-8 rounded-3xl border border-zinc-800">
+                <h3 class="text-xl font-bold mb-6 italic">Ingin Bertanya?</h3>
+                <a href="https://wa.me/6282333327332" class="flex items-center justify-between bg-green-600 hover:bg-green-700 p-4 rounded-2xl transition group mb-4">
+                    <span class="font-bold uppercase tracking-widest">WhatsApp Chat Sekarang</span>
+                    <i class="fab fa-whatsapp text-2xl group-hover:scale-110 transition"></i>
+                </a>
+                <a href="https://instagram.com" class="flex items-center justify-between bg-zinc-800 hover:bg-zinc-700 p-4 rounded-2xl transition group">
+                    <span class="font-bold uppercase tracking-widest text-sm">Follow Our Instagram</span>
+                    <i class="fab fa-instagram text-2xl group-hover:scale-110 transition"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 bg-black text-center border-t border-zinc-900">
+        <p class="text-zinc-600 text-sm uppercase tracking-[0.3em] font-medium">&copy; 2025 Fortis Fitness Kepanjen. Built for Champions.</p>
+    </footer>
+
+</body>
+</html>
